@@ -1,6 +1,6 @@
 cask "librewolf-signed" do
-  version "160.0-1"
-  sha256 "3fd2f84bcd5d480f0e86e404d28eebb969bf8939de8a5bac638e6d7b78d8c2e6"
+  version "161.0-1"
+  sha256 "d7e9385ae7ee00d6bde478da2a8667e57db456d61644e8c8e3332e83197bd9bb"
 
   url "https://github.com/instantcocoa/librewolf-signed/releases/download/v#{version}/librewolf-#{version}-macos-universal.dmg"
   name "LibreWolf"
